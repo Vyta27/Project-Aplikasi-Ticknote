@@ -5,6 +5,9 @@
 ## Kelas : I241B
 
 Link TimeLine :
+
+Link UX : https://www.figma.com/proto/llW2dAT51iHO76QwsVb8h7/Untitled?t=y2SkLJjNkmZvoWeG-1
+
 Link Video UX : https://youtube.com/shorts/JtJLw9zlhxw?feature=share 
 
 ## STORYBOARD
