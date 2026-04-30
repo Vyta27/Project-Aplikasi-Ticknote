@@ -4,7 +4,7 @@
 ## NIM   : 312410184
 ## Kelas : I241B
 
-Link TimeLine :
+Link TimeLine : https://sharing.clickup.com/90181771045/g/h/2kzm17t5-198/d05c6fc5007f4eb 
 
 Link UX : https://www.figma.com/proto/llW2dAT51iHO76QwsVb8h7/Untitled?t=y2SkLJjNkmZvoWeG-1
 
